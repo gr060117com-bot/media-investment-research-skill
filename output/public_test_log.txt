@@ -1,0 +1,10 @@
+test_coverage (__main__.PublicTest.test_coverage) ... ok
+test_no_missing_or_st (__main__.PublicTest.test_no_missing_or_st) ... ok
+test_permutation (__main__.PublicTest.test_permutation) ... ok
+test_rank_weights (__main__.PublicTest.test_rank_weights) ... ok
+test_same_pool_comparison (__main__.PublicTest.test_same_pool_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.148s
+
+OK

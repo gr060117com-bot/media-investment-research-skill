@@ -1,0 +1,19 @@
+﻿id,date,broker,report,segment,logic,risks,quant_proxy,source_url,source_type
+R01,2026-12-07,兴业证券,传媒行业2027年度策略：AI应用的奇点时刻,媒体,教材需求分化；渠道优化与控费；稳定分红,学龄人口变化；图书需求放缓,股息率；扣非ROE；现金流/净资产；收入增速,https://www.nxny.com/report/view_6549277.html,公开摘要
+R02,2026-12-07,兴业证券,传媒行业2027年度策略：AI应用的奇点时刻,广告营销,预算向线上效果广告迁移；看重转化能力,广告需求走弱；流量采购成本,营收增速；扣非利润增速；扣非ROE；现金流/净资产,https://www.nxny.com/report/view_6549277.html,公开摘要
+R03,2026-12-07,兴业证券,传媒行业2027年度策略：AI应用的奇点时刻,文化娱乐,游戏新品与出海提供增长动力；内容IP衍生,新作不及预期；监管；内容投入,营收增速；扣非利润增速；扣非ROE；盈利收益率,https://www.nxny.com/report/view_6549277.html,公开摘要
+R04,2026-12-07,兴业证券,传媒行业2027年度策略：AI应用的奇点时刻,互联网媒体,AI剧集供给增加；平台掌握分配流量；优质IP变现,内容同质化；头部集中；变现失败,营收增速；扣非利润增速；现金流/净资产,https://www.nxny.com/report/view_6549277.html,公开摘要
+R05,2026-12-13,中金公司,传媒互联网行业数据月报：关注AI文娱应用与内容催化,文化娱乐,跟踪版号后续上线与影视内容催化；IP价值释放,内容上线延迟；监管；盈利恢复偏慢,营收增速；扣非利润增速；盈利收益率,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850490755576/index.phtml,公开研报页面
+R06,2026-12-13,中金公司,传媒互联网行业数据月报：关注AI文娱应用与内容催化,互联网媒体,AI由效率工具进一步向内容供给与体验延伸,盈利修复低于预期；政策变化,现金流/净资产；扣非ROE；营收增速,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850490755576/index.phtml,公开研报页面
+R07,2026-12-13,申万宏源,互联网传媒周报：关注消费修复与红利 模型持续迭代,广告营销,消费修复向广告预算传导存在滞后；整合或改善成本；分红支撑,复苏慢于预期；并购不确定,营收增速；扣非利润增速；现金流/净资产；股息率,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850506180189/index.phtml,公开研报页面
+R08,2026-12-13,申万宏源,互联网传媒周报：关注消费修复与红利 模型持续迭代,媒体,关注教育出版业务稳定性与分红持续性,政策和需求变化,股息率；现金流/净资产；扣非ROE,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850506180189/index.phtml,公开研报页面
+R09,2026-12-13,申万宏源,互联网传媒周报：关注消费修复与红利 模型持续迭代,互联网媒体,AI制作效率提升但短剧分流长视频与资讯时长,竞争加剧；政策变化；项目效果不及预期,营收增速；扣非ROE；现金流/净资产,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850506180189/index.phtml,公开研报页面
+R10,2026-12-08,华龙证券,传媒行业周报：微短剧治理加码 内容供给趋向短形态,互联网媒体,微短剧专项治理强化内容合规；优质内容更关键,审核与下架风险,暂仅作风险标签不直接加分,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/industry/rptid/850032490591/index.phtml,公开研报页面
+R11,2026-12-08,华龙证券,传媒行业周报：微短剧治理加码 内容供给趋向短形态,文化娱乐,贺岁档供给与观众需求影响影视公司经营表现,票房和档期不确定,营收与核心利润增速为滞后代理,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/industry/rptid/850032490591/index.phtml,公开研报页面
+R12,2026-11-10,中信证券,传媒2026年三季报总结：AI商业化加速兑现，精品内容价值重估,媒体,出版经营趋稳；版权数据、国企改革和AI教育提供潜在增量,传统出版需求与新业务转化,股息率；现金流；扣非ROE,https://fund.eastmoney.com/a/202611103926892064.html,公开转载
+R13,2026-11-10,中信证券,传媒2026年三季报总结：AI商业化加速兑现，精品内容价值重估,广告营销,智能投放与模型服务可能形成新的收入来源；需检验变现和利润,技术投入、预算与盈利兑现,营收增速；扣非利润增速；现金流,https://fund.eastmoney.com/a/202611103926892064.html,公开转载
+R14,2026-11-10,中信证券,传媒2026年三季报总结：AI商业化加速兑现，精品内容价值重估,文化娱乐,游戏产品周期和全球化运营保持相对优势；影视院线环比改善,投资收益变动；新品及营销费用前置,营收及扣非利润增速,https://fund.eastmoney.com/a/202611103926892064.html,公开转载
+R15,2026-11-10,中信证券,传媒2026年三季报总结：AI商业化加速兑现，精品内容价值重估,互联网媒体,AI应用由提效向内容创新和平台变现延伸,商业化兑现及内容质量不确定,营收；ROE；现金流；平台指标待补,https://fund.eastmoney.com/a/202611103926892064.html,公开转载
+R16,2026-11-12,国盛证券,传媒行业2026年三季报总结：整体偏平稳 游戏高增速 出版边际修复,文化娱乐,申万口径游戏Q3收入同比增长15.5%；部分公司的扣非利润受投放与AI投入拖累,高基数、新品投放和AI前期成本,收入增速、扣非利润、盈利质量,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/847797504241/index.phtml,公开研报页面（申万口径）
+R17,2026-11-12,国盛证券,传媒行业2026年三季报总结：整体偏平稳 游戏高增速 出版边际修复,媒体,出版Q3收入同比下降1.0%，扣非归母同比增长19.6%；电视广播行业业绩承压,传统业务结构分化，需区分出版和广电,现金流、利润及分红,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/847797504241/index.phtml,公开研报页面（申万口径）
+R18,2026-11-13,长江证券,传媒互联网行业2026三季报综述：盈利短期承压 板块表现分化,广告营销,26年7-8月整体户外视频投放承压，楼宇液晶媒体表现相对较好,宏观需求、经营点位差异,营收、扣非利润、现金流,https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/847901587300/index.phtml,公开研报页面（长江自定义口径）

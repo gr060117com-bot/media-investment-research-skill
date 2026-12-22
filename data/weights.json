@@ -1,0 +1,21 @@
+{
+  "factors": {
+    "growth": "营业收入累计同比，正向",
+    "core_growth": "扣非归母净利润累计同比，正向",
+    "quality": "扣非ROE（同报告期，数据平台口径），正向",
+    "value": "100/正PE(TTM)，PE非正赋为0且标记，正向",
+    "dividend": "数据平台股息率%，正向",
+    "leverage": "负资产负债率%，正向",
+    "cash": "100×每股经营现金流/每股净资产，正向",
+    "reversal": "过去5个交易日累计收益的相反数%，正向",
+    "lowvol": "过去20个交易日日涨跌幅样本标准差的相反数，正向"
+  },
+  "weights_A": {"growth": 0.1111111111111111,"core_growth":0.1111111111111111,"quality":0.1111111111111111,"value":0.1111111111111111,"dividend":0.1111111111111111,"leverage":0.1111111111111111,"cash":0.1111111111111111,"reversal":0.1111111111111111,"lowvol":0.1111111111111111},
+  "weights_B": {
+    "媒体": {"growth":0.05,"core_growth":0.10,"quality":0.10,"value":0.10,"dividend":0.25,"leverage":0.10,"cash":0.15,"reversal":0.05,"lowvol":0.10},
+    "广告营销": {"growth":0.15,"core_growth":0.20,"quality":0.15,"value":0.10,"dividend":0.05,"leverage":0.10,"cash":0.15,"reversal":0.05,"lowvol":0.05},
+    "文化娱乐": {"growth":0.20,"core_growth":0.20,"quality":0.15,"value":0.15,"dividend":0.05,"leverage":0.05,"cash":0.05,"reversal":0.10,"lowvol":0.05},
+    "互联网媒体": {"growth":0.15,"core_growth":0.15,"quality":0.15,"value":0.10,"dividend":0.05,"leverage":0.05,"cash":0.15,"reversal":0.10,"lowvol":0.10}
+  },
+  "status": "依据公开研报形成的研究者初始假设，未经历史优化或预测验证；非行业官方权重"
+}

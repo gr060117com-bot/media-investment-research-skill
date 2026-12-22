@@ -1,0 +1,9 @@
+{
+  "prior_ic_rows": 196,
+  "prior_signal_windows": 98,
+  "prior_aggregate_match": true,
+  "scope": "旧中证1000因子输出复核；不可视作本次传媒历史验证",
+  "current_ablation_rank_correlation": 0.9829450798548295,
+  "max_abs_rank_change": 1,
+  "full_citics_backtest": "not run: missing dated membership, original label-level data and point-in-time fundamentals"
+}

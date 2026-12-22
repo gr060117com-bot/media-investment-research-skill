@@ -1,0 +1,119 @@
+{
+  "mode": "replay",
+  "market_date": "2026-12-18",
+  "information_cutoff": "2026-12-20",
+  "scope": "固定公开数据快照复现；不是在线检索或回测",
+  "evidence_audit": {
+    "evidence_rows": 18,
+    "distinct_reports": 7,
+    "covered_segments": [
+      "互联网媒体",
+      "媒体",
+      "广告营销",
+      "文化娱乐"
+    ],
+    "latest_report": "2026-12-13",
+    "note": "检查字段、时点和去重，不代表Python已核实研报内容"
+  },
+  "inputs": [
+    {
+      "name": "evidence.csv",
+      "sha256": "00c9826510d5979b3d17b90c750d0fe5d08ba1dd8d0929fb13ac44b00522bbb8"
+    },
+    {
+      "name": "focus_facts.csv",
+      "sha256": "9b71a7f51328d6cc99ac4c241c0bf9991a3e864a695909a2bc190c78032dcd76"
+    },
+    {
+      "name": "focus_forecasts.csv",
+      "sha256": "acae4a62e581641134f3d8cf2519e8690b1dce13fde58e244722c5d9fd0eb758"
+    },
+    {
+      "name": "fundamentals.csv",
+      "sha256": "262a69c69d92dcc0a4847e3c661dd3b6f26c494ca21615260a8d160f4c4b160e"
+    },
+    {
+      "name": "prior_label_coverage.csv",
+      "sha256": "d9e48d4c3fc237f01ab9194f6a6c276e5dd4173cecc580b77cabd32eb976c4f4"
+    },
+    {
+      "name": "prior_quintile_summary.csv",
+      "sha256": "d87935b053a7cbc505212723b8b714ca98b16d6bb013c34204e4dbcb1bf80e05"
+    },
+    {
+      "name": "prior_rank_ic_by_date.csv",
+      "sha256": "d44b0523be25dc8c59d3df4777b1ed2028f29ac92a4481253aeed32f7871b2c3"
+    },
+    {
+      "name": "prior_rank_ic_summary.csv",
+      "sha256": "b8041c7f4538d96a956e5e1a8113230275468eaf2f0eec35ce65c20e321db65d"
+    },
+    {
+      "name": "public_sw_l1_codes.csv",
+      "sha256": "8cc9d462c44148e8d9170b4324e47cac0dff772ad22d6fe0bc1befed15b386d4"
+    },
+    {
+      "name": "public_sw_snapshot.csv",
+      "sha256": "8f642c564bfd3643dd0af24acad7cfbbc2b5c6587b3f71790465f1e02506e8c7"
+    },
+    {
+      "name": "quotes.csv",
+      "sha256": "9bc90a584bf97b4e706692bcb2323ffeed9bfb619844f5cd114f7525c199ddbd"
+    },
+    {
+      "name": "weights.json",
+      "sha256": "2d53fe5dfee510b99564397c3b861b244b2eb033366428b4e9e1d9ee8c73e416"
+    }
+  ],
+  "steps": [
+    {
+      "step": "score.py",
+      "status": "passed"
+    },
+    {
+      "step": "test_score.py",
+      "status": "passed"
+    },
+    {
+      "step": "prior_evidence.py",
+      "status": "passed"
+    },
+    {
+      "step": "public_screen.py",
+      "status": "passed"
+    },
+    {
+      "step": "test_public_screen.py",
+      "status": "passed"
+    },
+    {
+      "step": "focus_valuation.py",
+      "status": "passed"
+    },
+    {
+      "step": "render_report.py",
+      "status": "passed"
+    },
+    {
+      "step": "render_public.py",
+      "status": "passed"
+    },
+    {
+      "step": "render_final.py",
+      "status": "passed"
+    },
+    {
+      "step": "enhance_visual.py",
+      "status": "passed"
+    },
+    {
+      "step": "rewrite_report.py",
+      "status": "passed"
+    },
+    {
+      "step": "structure_answer.py",
+      "status": "passed"
+    }
+  ],
+  "limitations": "刷新分支只输出评分与审核底稿；AI/研究者须重新写行业观点和单股报告，不会复制旧叙述。"
+}

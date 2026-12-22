@@ -1,0 +1,43 @@
+{
+  "mode": "refresh",
+  "market_date": "2026-12-18",
+  "information_cutoff": "2026-12-20",
+  "scope": "未核实成分股；仅样本评分",
+  "evidence_audit": {
+    "evidence_rows": 18,
+    "distinct_reports": 7,
+    "covered_segments": [
+      "互联网媒体",
+      "媒体",
+      "广告营销",
+      "文化娱乐"
+    ],
+    "latest_report": "2026-12-13",
+    "note": "检查字段、时点和去重，不代表Python已核实研报内容"
+  },
+  "inputs": [
+    {
+      "name": "evidence.csv",
+      "sha256": "00c9826510d5979b3d17b90c750d0fe5d08ba1dd8d0929fb13ac44b00522bbb8"
+    },
+    {
+      "name": "fundamentals.csv",
+      "sha256": "262a69c69d92dcc0a4847e3c661dd3b6f26c494ca21615260a8d160f4c4b160e"
+    },
+    {
+      "name": "quotes.csv",
+      "sha256": "9bc90a584bf97b4e706692bcb2323ffeed9bfb619844f5cd114f7525c199ddbd"
+    },
+    {
+      "name": "weights.json",
+      "sha256": "2d53fe5dfee510b99564397c3b861b244b2eb033366428b4e9e1d9ee8c73e416"
+    }
+  ],
+  "steps": [
+    {
+      "step": "score.py",
+      "status": "passed"
+    }
+  ],
+  "limitations": "刷新分支只输出评分与审核底稿；AI/研究者须重新写行业观点和单股报告，不会复制旧叙述。"
+}

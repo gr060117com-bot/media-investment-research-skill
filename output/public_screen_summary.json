@@ -1,0 +1,20 @@
+{
+  "snapshot_date": "2026-12-18",
+  "scope": "公开申万传媒129只；非中信全量",
+  "universe": 129,
+  "eligible_4": 122,
+  "eligible_6": 59,
+  "excluded_4": {
+    "ST/*ST排除": 6,
+    "四因子字段缺失": 1
+  },
+  "A4_B4_rank_corr": 0.9689340457349385,
+  "same_pool_B4_B6_rank_corr": 0.7181695534950278,
+  "cross_source_matches": 12,
+  "close_matching": 12,
+  "growth_matching": 12,
+  "dividend_rank_corr": 0.9968382965312229,
+  "dividend_max_rank_change": 1,
+  "dividend_max_abs_diff_pp": 2.4800000000000004,
+  "notes": "完整快照筛选；不代表预期收益。4因子不使用缺失估值和股息率；6因子只在完整数据子样本中计算，不填补缺失。"
+}

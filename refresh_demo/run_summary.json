@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-18",
+  "n_stocks": 12,
+  "n_quote_records": 240,
+  "n_industries": 4,
+  "A_B_rank_corr": 0.9204256048110595,
+  "sensitivity_min_corr": 0.99124495269876,
+  "sensitivity_max_corr": 0.9982502173821435,
+  "historical_validation": "未执行；需要历史PIT成分、财务披露日及未来收益"
+}

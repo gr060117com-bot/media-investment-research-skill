@@ -1,0 +1,15 @@
+id,metric,value,unit,period,published,source_url,source_type
+F01,shares,14442199726,股,2026-07-02,2026-07-02,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-02/01f7048b-a69e-447f-b6c8-ebbda72c2eea.PDF,权益分派公告
+F02,2025_fy_np,2946332500.88,元,2025-12-31,2026-04-29,https://static.cninfo.com.cn/finalpage/2026-04-29/1225251512.PDF,年报
+F03,2025_q3_ytd_np,4240475945.45,元,2025-09-30,2025-10-30,https://disc.static.szse.cn/disc/disk03/finalpage/2025-10-30/364520c7-0e40-45ad-9392-04821421afee.PDF,季报
+F04,2026_q3_ytd_np,4475661365.10,元,2026-09-30,2026-10-28,https://static.cninfo.com.cn/finalpage/2026-10-28/1225628192.PDF,季报
+F05,2025_fy_core,2719391993.26,元,2025-12-31,2026-04-29,https://static.cninfo.com.cn/finalpage/2026-04-29/1225251512.PDF,年报
+F06,2025_q3_ytd_core,4004927625.14,元,2025-09-30,2025-10-30,https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=11563811,季报转载
+F07,2026_q3_ytd_core,3588017637.16,元,2026-09-30,2026-10-28,https://static.cninfo.com.cn/finalpage/2026-10-28/1225628192.PDF,季报
+F08,2026_q3_ytd_ocf,6002129175.51,元,2026-09-30,2026-10-28,https://static.cninfo.com.cn/finalpage/2026-10-28/1225628192.PDF,季报
+F09,2025_q3_dividend,0.05,元/股,2025-11-25,2025-11-17,https://stock.stockstar.com/AN2025111800001617.shtml,公告摘要（除息日）
+F10,2025_fy_dividend,0.19,元/股,2026-07-09,2026-07-02,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-07-02/01f7048b-a69e-447f-b6c8-ebbda72c2eea.PDF,权益分派公告
+F11,2026_h1_dividend,0.05,元/股,2026-09-04,2026-08-28,https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-28/2c475fab-6635-42b8-bbaa-e95c99d8041e.PDF,季报第8页追溯分派
+F12,proposed_new_shares,1534540509,股,2026-09-24,2026-09-24,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-09-24/2d37af33-aa12-4a94-92fd-35c886f8f68f.PDF,重组草案摘要第48页
+F13,proposed_issue_price,5.06,元/股,2026-09-24,2026-09-24,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-09-24/2d37af33-aa12-4a94-92fd-35c886f8f68f.PDF,重组草案摘要第48页
+F14,affiliate_loss_impairment_2025,2528000000,元,2025-12-31,2026-04-29,https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-29/33b41312-380e-4393-894c-be3039d0070d.PDF,年报相关说明

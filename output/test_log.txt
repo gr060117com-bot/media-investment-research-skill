@@ -1,0 +1,14 @@
+test_contribution_sum (__main__.ScoringTest.test_contribution_sum) ... ok
+test_coverage (__main__.ScoringTest.test_coverage) ... ok
+test_duplicate (__main__.ScoringTest.test_duplicate) ... ok
+test_invalid_market_date (__main__.ScoringTest.test_invalid_market_date) ... ok
+test_missing_financial (__main__.ScoringTest.test_missing_financial) ... ok
+test_missing_quotes (__main__.ScoringTest.test_missing_quotes) ... ok
+test_pe_zero (__main__.ScoringTest.test_pe_zero) ... ok
+test_reproducibility (__main__.ScoringTest.test_reproducibility) ... ok
+test_sensitivity (__main__.ScoringTest.test_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.563s
+
+OK

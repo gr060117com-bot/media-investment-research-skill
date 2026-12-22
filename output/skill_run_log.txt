@@ -1,0 +1,185 @@
+=== score.py ===
+{
+  "as_of": "2026-12-18",
+  "n_stocks": 12,
+  "n_quote_records": 240,
+  "n_industries": 4,
+  "A_B_rank_corr": 0.9204256048110595,
+  "sensitivity_min_corr": 0.99124495269876,
+  "sensitivity_max_corr": 0.9982502173821435,
+  "historical_validation": "未执行；需要历史PIT成分、财务披露日及未来收益"
+}
+name segment  rank_A   score_A  rank_B   score_B
+恺英网络    文化娱乐       1 75.757576       1 86.363636
+分众传媒    广告营销       3 68.686869       2 68.181818
+新媒股份   互联网媒体       2 69.696970       3 66.363636
+中南传媒      媒体       4 61.616162       4 64.545455
+中原传媒      媒体       6 48.484848       5 52.272727
+凤凰传媒      媒体       8 43.434343       5 52.272727
+三七互娱    文化娱乐       5 51.515152       7 44.545455
+ 人民网   互联网媒体       7 45.454545       8 43.181818
+蓝色光标    广告营销      11 33.333333       9 41.363636
+易点天下    广告营销       9 36.363636      10 38.181818
+芒果超媒   互联网媒体      10 35.353535      11 33.636364
+光线传媒    文化娱乐      12 30.303030      12 18.181818
+
+
+
+=== test_score.py ===
+
+test_contribution_sum (__main__.ScoringTest.test_contribution_sum) ... ok
+test_coverage (__main__.ScoringTest.test_coverage) ... ok
+test_duplicate (__main__.ScoringTest.test_duplicate) ... ok
+test_invalid_market_date (__main__.ScoringTest.test_invalid_market_date) ... ok
+test_missing_financial (__main__.ScoringTest.test_missing_financial) ... ok
+test_missing_quotes (__main__.ScoringTest.test_missing_quotes) ... ok
+test_pe_zero (__main__.ScoringTest.test_pe_zero) ... ok
+test_reproducibility (__main__.ScoringTest.test_reproducibility) ... ok
+test_sensitivity (__main__.ScoringTest.test_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.522s
+
+OK
+
+
+=== prior_evidence.py ===
+     period   factor  windows  mean_rank_ic     icir  complete_quintile_windows  top_bottom_return_diff
+development  low_vol       22      0.149060 0.326926                         11                0.021162
+development reversal       22      0.037618 0.129163                         11                0.007153
+ validation  low_vol       76      0.007122 0.033736                         25               -0.013029
+ validation reversal       76      0.029544 0.198570                         25               -0.003436
+name  rank_B  rank_B0  rank_change_B0_minus_B
+恺英网络       1        1                       0
+分众传媒       2        3                       1
+新媒股份       3        2                      -1
+中南传媒       4        4                       0
+中原传媒       5        5                       0
+凤凰传媒       5        6                       1
+三七互娱       7        7                       0
+ 人民网       8        9                       1
+蓝色光标       9        8                      -1
+易点天下      10       10                       0
+芒果超媒      11       11                       0
+光线传媒      12       12                       0
+{
+  "prior_ic_rows": 196,
+  "prior_signal_windows": 98,
+  "prior_aggregate_match": true,
+  "scope": "旧中证1000因子输出复核；不可视作本次传媒历史验证",
+  "current_ablation_rank_correlation": 0.9829450798548295,
+  "max_abs_rank_change": 1,
+  "full_citics_backtest": "not run: missing dated membership, original label-level data and point-in-time fundamentals"
+}
+
+
+
+=== public_screen.py ===
+{
+  "snapshot_date": "2026-12-18",
+  "scope": "公开申万传媒129只；非中信全量",
+  "universe": 129,
+  "eligible_4": 122,
+  "eligible_6": 59,
+  "excluded_4": {
+    "ST/*ST排除": 6,
+    "四因子字段缺失": 1
+  },
+  "A4_B4_rank_corr": 0.9689340457349385,
+  "same_pool_B4_B6_rank_corr": 0.7181695534950278,
+  "cross_source_matches": 12,
+  "close_matching": 12,
+  "growth_matching": 12,
+  "dividend_rank_corr": 0.9968382965312229,
+  "dividend_max_rank_change": 1,
+  "dividend_max_abs_diff_pp": 2.4800000000000004,
+  "notes": "完整快照筛选；不代表预期收益。4因子不使用缺失估值和股息率；6因子只在完整数据子样本中计算，不填补缺失。"
+}
+     code  name  sw2 proxy_segment  close  growth  profit_yoy   roe  return5  pe_ttm  dividend           risk_flag   score_A  rank_A   score_B  rank_B  group_rank_B
+002558.SZ  巨人网络  游戏Ⅱ          文化娱乐  18.47   98.45      103.73 18.51    -4.05   10.89      5.34          需进一步核查利润质量 89.049587       2 91.862683       1             1
+002602.SZ  世纪华通  游戏Ⅱ          文化娱乐  10.50   22.31       45.37 19.17    -7.81   10.21      1.33          需进一步核查利润质量 89.979339       1 89.065480       2             2
+002517.SZ  恺英网络  游戏Ⅱ          文化娱乐  14.89   78.11       30.69 19.70    -3.12   13.31      1.33          需进一步核查利润质量 82.851240       3 85.632549       3             3
+603444.SH   吉比特  游戏Ⅱ          文化娱乐 326.95   22.53       30.55 27.98    -2.84   10.88      7.01          需进一步核查利润质量 79.132231       5 82.008900       4             4
+300299.SZ  富春股份  游戏Ⅱ          文化娱乐   4.72    5.51      579.06 11.03    -2.48     NaN       NaN    PE(TTM)缺失；不能视作低估 77.479339       8 81.627463       5             5
+300291.SZ  百纳千成 影视院线          文化娱乐   4.82  269.87       92.57 -0.25    -7.31     NaN       NaN 利润同比为正但ROE为负；需查亏损基数 78.512397       7 80.292435       6             6
+002095.SZ 生 意 宝 数字媒体         互联网媒体  14.90   48.48      435.89  1.08    -4.61     NaN      0.34    PE(TTM)缺失；不能视作低估 78.719008       6 79.263711       7             1
+002292.SZ  奥飞娱乐 影视院线          文化娱乐   7.28    8.96      267.21  6.19    -2.28   52.02       NaN          需进一步核查利润质量 72.210744      11 77.558805       8             7
+600358.SH  国旅联合 广告营销          广告营销   4.71    1.50       38.96 11.68    -2.28     NaN       NaN    PE(TTM)缺失；不能视作低估 68.698347      16 75.995492       9             1
+002264.SZ 新 华 都 广告营销          广告营销   5.31   17.82       -9.02  7.93    -7.81   24.91      2.80          需进一步核查利润质量 79.855372       4 75.469572      10             2
+proxy_segment  total  eligible4  eligible6  median_return5  median_growth  median_profit_yoy  median_roe  median_positive_pe  median_available_dividend
+        互联网媒体     14         13          8          -2.660          1.010              9.345       0.785             113.325                      0.755
+           媒体     42         41         29          -2.415         -7.365            -10.755       2.650              32.100                      2.230
+         广告营销     28         26          6          -2.955          2.710             -1.735       2.220              79.490                      0.290
+         文化娱乐     45         42         16          -3.120         -6.860            -22.640       0.510              25.160                      1.310
+
+
+
+=== test_public_screen.py ===
+
+test_coverage (__main__.PublicTest.test_coverage) ... ok
+test_no_missing_or_st (__main__.PublicTest.test_no_missing_or_st) ... ok
+test_permutation (__main__.PublicTest.test_permutation) ... ok
+test_rank_weights (__main__.PublicTest.test_rank_weights) ... ok
+test_same_pool_comparison (__main__.PublicTest.test_same_pool_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.148s
+
+OK
+
+
+=== focus_valuation.py ===
+{
+  "price": 5.64,
+  "share_count": 14442199726,
+  "market_cap_100m": 814.5400645464,
+  "ttm_np_100m": 31.815179205300005,
+  "ttm_core_np_100m": 23.024820052800003,
+  "ttm_pe": 25.60224662857495,
+  "ttm_core_pe": 35.37660935801083,
+  "2025_q4_np_100m": -12.941434445699997,
+  "annual_2025_np_100m": 29.463325008800002,
+  "2025_affiliate_impact_100m": 25.28,
+  "ttm_dividend_per_share": 0.24,
+  "ttm_dividend_yield_pct": 4.25531914893617,
+  "ocf_to_np_ytd": 1.3410597196456784,
+  "proposed_new_shares": 1534540509,
+  "post_shares": 15976740235,
+  "share_count_increase_pct": 10.62539320957734,
+  "eps_dilution_pct_if_profit_fixed": 9.604841077895887
+}
+broker  published  year  net_profit_100m  eps_existing  pe_existing  eps_pro_forma_fixed_np  pe_pro_forma_fixed_np  required_incremental_np_100m                                                                                              source_url
+  华福证券 2026-10-28  2026            56.20      0.389137    14.493595                0.351761              16.033597                      5.971471 https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/846559473363/index.phtml
+  华福证券 2026-10-28  2027            52.27      0.361925    15.583319                0.327163              17.239108                      5.553893 https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/846559473363/index.phtml
+  华福证券 2026-10-28  2028            55.03      0.381036    14.801746                0.344438              16.374489                      5.847154 https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/company/rptid/846559473363/index.phtml
+  东吴证券 2026-10-29  2026            56.10      0.388445    14.519431                0.351135              16.062177                      5.960846                              https://pdf.dfcfw.com/pdf/H3_AP202610301831190271_1.pdf?1793320970000.pdf=
+  东吴证券 2026-10-29  2027            59.71      0.413441    13.641602                0.373731              15.091076                      6.344422                              https://pdf.dfcfw.com/pdf/H3_AP202610301831190271_1.pdf?1793320970000.pdf=
+  东吴证券 2026-10-29  2028            65.38      0.452701    12.458551                0.409220              13.782321                      6.946882                              https://pdf.dfcfw.com/pdf/H3_AP202610301831190271_1.pdf?1793320970000.pdf=
+
+
+
+=== render_report.py ===
+
+
+
+=== render_public.py ===
+
+
+
+=== render_final.py ===
+
+
+
+=== enhance_visual.py ===
+Enhanced visual report: /workspace/scratch/78630e5011dd/project_answer/report.html
+
+
+
+=== rewrite_report.py ===
+Edited 108 headings, paragraphs and list items. Tables, source URLs and chart script retained.
+
+
+
+=== structure_answer.py ===
+Question order and actual Skill presented; all tables, chart data and web source links preserved.
+

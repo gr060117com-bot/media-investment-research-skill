@@ -1,0 +1,3 @@
+pandas>=1.5
+numpy>=1.23
+# Optional: tushare for the authorized data loader

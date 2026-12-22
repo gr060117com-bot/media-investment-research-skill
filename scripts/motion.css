@@ -1,0 +1,33 @@
+/* Quiet micro-interactions; preserves research reading and chart controls. */
+html {scroll-behavior:auto;scroll-padding-top:0}
+main>h2 {scroll-margin-top:84px}
+.nav-rail {position:sticky;top:0;z-index:20;height:80px;margin:12px 0 18px;display:flex;align-items:flex-start}
+.nav-rail>nav {width:100%;height:80px;margin:0;padding:10px 12px;display:flex;flex-wrap:nowrap;align-items:center;gap:5px;overflow-x:auto;overflow-y:hidden;background:#fff;border:1px solid #d9e4ec;border-radius:12px;box-shadow:0 5px 22px #172d440d;scrollbar-width:thin;transition:height 200ms ease-out,background 200ms ease-out,box-shadow 200ms ease-out,backdrop-filter 200ms ease-out}
+.nav-rail.is-compact>nav {height:64px;background:#ffffffeb;backdrop-filter:blur(12px);box-shadow:0 5px 22px #172d441a}
+.nav-rail a {position:relative;flex:none;color:#405c74;white-space:nowrap;border-radius:8px;padding:9px 11px;font-size:13px;font-weight:550;text-decoration:none;transition:transform 150ms ease-out,background 150ms ease-out,color 150ms ease-out,box-shadow 150ms ease-out}
+.nav-rail a.current {background:#e2f1f4;color:#0f627c;font-weight:700}
+.nav-rail a.current::after {content:'';position:absolute;left:11px;right:11px;bottom:4px;height:2px;border-radius:2px;background:#13868b}
+.card,.viz-panel,.unit-group {transition:border-color 150ms ease-out,box-shadow 150ms ease-out}
+.stat {position:relative;overflow:hidden;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--lift,0px)) scale(var(--zoom,1));transition:transform 300ms ease-out,box-shadow 150ms ease-out,border-color 150ms ease-out,background 150ms ease-out}
+.stat:before {content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(150px circle at var(--sx,50%) var(--sy,50%),#68b5d924,transparent 80%);transition:opacity 150ms ease-out}
+.action,.controls button {transition:transform 150ms ease-out,box-shadow 150ms ease-out,background 150ms ease-out,color 150ms ease-out}
+main>header::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;background:radial-gradient(240px circle at var(--hx,50%) var(--hy,50%),rgba(137,222,225,.15),transparent 100%);transition:opacity 180ms ease-out}
+@media(hover:hover) and (pointer:fine) {
+ main>header:hover::before{opacity:1}
+ .nav-rail a:hover {background:#e1edf3;transform:translateY(-2px);box-shadow:0 3px 10px #173e5014;color:#0f627c;text-decoration:none}
+ .action:hover {transform:translateY(-2px);box-shadow:0 5px 12px #143f5840;background:#0d374f}
+ .controls button:hover {background:#d8e7ed;transform:translateY(-2px);box-shadow:0 3px 8px #143f5818}
+ .controls button.active:hover {background:#f0f5f7}
+ .card:hover,.viz-panel:hover,.unit-group:hover {border-color:#bed5e1;box-shadow:0 8px 24px #16374f10}
+ .stat:hover {--lift:-2px;--zoom:1.02;box-shadow:0 8px 22px #16374f20;border-color:#a7ceda;background:linear-gradient(145deg,#e8f3f8,#f5fbfd)}
+ .stat:hover::before{opacity:1}
+}
+.motion-reveal {transition:opacity 400ms ease-out,translate 400ms ease-out;transition-delay:var(--reveal-delay,0ms)}
+.motion-reveal.pending {opacity:0;translate:0 24px}
+.motion-reveal.pending:focus-within {opacity:1;translate:0 0}
+.back-top {position:fixed;right:24px;bottom:24px;z-index:30;width:48px;height:48px;display:grid;place-items:center;border:1px solid #fff8;border-radius:50%;background:#123e58;color:white;box-shadow:0 5px 20px #143f5840;font-size:24px;line-height:1;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px);transition:opacity 200ms ease-out,transform 150ms ease-out,background 150ms ease-out,visibility 200ms}
+.back-top.show {opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.back-top.show:hover,.back-top:focus-visible {transform:translateY(-2px);background:#0b7180;box-shadow:0 8px 22px #143f5850}
+@media(max-width:700px){.nav-rail{height:64px;margin:10px 0 14px}.nav-rail>nav{height:64px;padding:7px 8px}.nav-rail a{padding:8px 10px;font-size:12px}.back-top{right:16px;bottom:16px}}
+@media(prefers-reduced-motion:reduce){.motion-reveal.pending{opacity:1;translate:none}.stat{transform:none!important}.motion-reveal{transition:none!important}}
+@media print{.nav-rail,.back-top{display:none!important}.motion-reveal.pending{opacity:1!important;translate:none!important}.stat{transform:none!important}}

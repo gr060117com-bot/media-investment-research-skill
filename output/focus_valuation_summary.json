@@ -1,0 +1,19 @@
+{
+  "price": 5.64,
+  "share_count": 14442199726,
+  "market_cap_100m": 814.5400645464,
+  "ttm_np_100m": 31.815179205300005,
+  "ttm_core_np_100m": 23.024820052800003,
+  "ttm_pe": 25.60224662857495,
+  "ttm_core_pe": 35.37660935801083,
+  "2025_q4_np_100m": -12.941434445699997,
+  "annual_2025_np_100m": 29.463325008800002,
+  "2025_affiliate_impact_100m": 25.28,
+  "ttm_dividend_per_share": 0.24,
+  "ttm_dividend_yield_pct": 4.25531914893617,
+  "ocf_to_np_ytd": 1.3410597196456784,
+  "proposed_new_shares": 1534540509,
+  "post_shares": 15976740235,
+  "share_count_increase_pct": 10.62539320957734,
+  "eps_dilution_pct_if_profit_fixed": 9.604841077895887
+}
